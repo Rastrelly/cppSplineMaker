@@ -129,9 +129,11 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="cppSplineMaker.cpp" />
+    <ClCompile Include="splineSolver.cpp" />
     <ClCompile Include="TGaussSolver.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="splineSolver.h" />
     <ClInclude Include="TEigenSolver.h" />
     <ClInclude Include="TGaussSolver.h" />
   </ItemGroup>
